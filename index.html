@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <p class="subtitle">CLASSIC TWO-PLAYER GAME</p>
+        <h1>TIC TAC TOE</h1>
+
+        <div class="scoreboard">
+            <div class="score x-score">
+                <p>PLAYER X</p>
+                <h2 id="scoreX">0</h2>
+            </div>
+
+            <div class="score">
+                <p>DRAWS</p>
+                <h2 id="scoreDraw">0</h2>
+            </div>
+
+            <div class="score o-score">
+                <p>PLAYER O</p>
+                <h2 id="scoreO">0</h2>
+            </div>
+        </div>
+
+        <h3 id="status" aria-live="polite">Player X's turn</h3>
+
+        <div class="board">
+            <button class="cell" data-index="0" aria-label="Cell 1"></button>
+            <button class="cell" data-index="1" aria-label="Cell 2"></button>
+            <button class="cell" data-index="2" aria-label="Cell 3"></button>
+            <button class="cell" data-index="3" aria-label="Cell 4"></button>
+            <button class="cell" data-index="4" aria-label="Cell 5"></button>
+            <button class="cell" data-index="5" aria-label="Cell 6"></button>
+            <button class="cell" data-index="6" aria-label="Cell 7"></button>
+            <button class="cell" data-index="7" aria-label="Cell 8"></button>
+            <button class="cell" data-index="8" aria-label="Cell 9"></button>
+        </div>
+
+        <div class="buttons">
+            <button id="restart">Restart Game</button>
+            <button id="reset">Reset Score</button>
+        </div>
+
+        <p class="footer">Think. Play. Win.</p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
